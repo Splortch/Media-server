@@ -4,10 +4,10 @@
     <ProjectReference Include="../Infrastructure/Infrastructure.csproj" />
     <ProjectReference Include="../Media/Media.csproj" />
     <ProjectReference Include="../Services/Services.csproj" />
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
     <PackageReference
       Include="Microsoft.EntityFrameworkCore.Design"
-      Version="10.0.15"
+      Version="10.0.16"
       PrivateAssets="all"
     />
   </ItemGroup>
